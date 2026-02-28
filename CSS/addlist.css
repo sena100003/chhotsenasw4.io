@@ -1,0 +1,250 @@
+*{
+    padding: 0;
+    margin: 0;
+
+}
+body{
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    font-family: sans-serif;
+    height: 100vh;
+    width: 100%;
+    background-image: linear-gradient(to right, #182848 0%, #182848  100%, #4b6cb7  100%)
+    /* background: linear-gradient(rgba(1, 88, 181, 0.6),rgba(0, 123, 255, 0.276),rgba(0, 123, 255, 0.135)); */
+}
+@font-face {
+    font-family: 'Ubuntu';
+    src: url('/FONTS/Ubuntu-Medium.ttf');
+}
+@font-face {
+    font-family: 'Momo';
+    src: url('/FONTS/MomoTrustDisplay-Regular.ttf');
+}
+@font-face {
+    font-family: 'Ubuntu-rigular';
+    src: url('/FONTS/Ubuntu-Regular.ttf');
+}
+
+.container {
+    background: white;
+    border-radius: 20px;
+    padding: 40px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    width: 100%;
+    max-width: 500px;
+    animation: slideIn 0.5s ease-out;
+    box-shadow: rgba(0, 0, 0, 0.4) 0px 2px 4px, rgba(0, 0, 0, 0.3) 0px 7px 13px -3px, rgba(0, 0, 0, 0.2) 0px -3px 0px inset;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+h2 {
+    color: rgb(15, 67, 139);
+    margin-bottom: 30px;
+    text-align: center;
+    font-size: 30px;
+    font-weight: 600;
+    font-family: 'Ubuntu';
+}
+
+.input-group {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+#subject {
+    flex: 1;
+    padding: 15px 20px;
+    border-radius: 12px;
+    font-size: 16px;
+    transition: all 0.3s ease;
+    outline: none;
+    width: 67.535%;
+    margin-bottom: 20px;
+     font-weight: bold;
+    color: rgb(15, 67, 139);
+    font-size: 20px;
+    border: 2px solid  rgb(15, 67, 139);
+    
+}
+
+#subject:focus {
+    border-color: #667eea;
+    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+    
+}
+
+
+
+         button {
+            background-image: linear-gradient(to right, #4b6cb7 0%, #182848  51%, #4b6cb7  100%)
+        }
+         button {
+            margin: 10px;
+            padding: 15px 20px;
+            text-align: center;
+            text-transform: uppercase;
+            transition: 0.5s;
+            background-size: 200% auto;
+            color: white;            
+            box-shadow: 0 0 20px #eee;
+            border-radius: 10px;
+            border: none;
+            font-family: 'Ubuntu';
+          }
+
+        button:hover {
+            background-position: right center; /* change the direction of the change here */
+            color: #fff;
+            text-decoration: none;
+          }
+button:active {
+    transform: translateY(0);
+}
+
+#listsubject {
+    list-style: none;
+    max-height: 400px;
+    overflow-y: auto;
+}
+
+#listsubject::-webkit-scrollbar {
+    width: 8px;
+}
+
+#listsubject::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 10px;
+}
+
+#listsubject::-webkit-scrollbar-thumb {
+    background: #667eea;
+    border-radius: 10px;
+}
+
+#listsubject li {
+    background: #f8f9ff;
+    padding: 0px 0px 0px 15px;
+    margin-bottom: 10px;
+    border-radius: 12px;
+    display: flex;
+    font-weight: bold;
+    color: rgb(15, 67, 139);
+    font-size: 20px;
+    justify-content: space-between;
+    align-items: center;
+    transition: all 0.3s ease;
+    animation: fadeIn 0.5s ease-out;
+    
+    border-left: 4px solid #667eea;
+}
+
+/* text grows, buttons stay fixed */
+/* #listsubject li span {
+    flex: 1;
+    word-break: break-word;
+   
+} */
+
+/* keep buttons together & fixed size */
+/* #listsubject li button {
+    flex-shrink: 0;
+    width: 90px;
+    margin: 0;
+} */
+
+/* add new subject */
+#listsubject {
+  padding: 0;
+}
+
+.list-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 7px;
+  padding: 8px 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+
+/* Subject text */
+.subject-text {
+  flex: 1;                     /* ⭐️ important */
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+/* Buttons */
+.list-item button {
+  margin-left: 6px;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateX(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+#listsubject li:hover {
+    background: #e8ebff;
+    transform: translateX(5px);
+}
+
+.delete-btn {
+    background: #ff4757;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 8px rgba(255, 71, 87, 0.3);
+}
+
+.delete-btn:hover {
+    background: #ff3838;
+    transform: scale(1.05);
+}
+
+.empty-state {
+    text-align: center;
+    color: #999;
+    padding: 40px 20px;
+    font-size: 16px;
+}
+
+@media (max-width: 600px) {
+    .container {
+        padding: 30px 20px;
+    }
+
+    h2 {
+        font-size: 24px;
+    }
+
+    .input-group {
+        flex-direction: column;
+    }
+
+    button {
+        width: 100%;
+    }
+}
